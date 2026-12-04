@@ -1,0 +1,190 @@
+{
+	"credit": "Made with Blockbench",
+	"textureSize": [64, 32],
+	"models": [
+		{
+			"part": "head",
+			"id": "head",
+			"invertAxis": "xy",
+			"translate": [0, -18, 0],
+			"texture": "textures/entity/creeper/creeper_armor.png",
+			"textureSize": [64, 32],
+			"boxes": [
+				{"coordinates": [-4.6, 16.5, -4.5, 9, 9, 9], "textureOffset": [0, 0]}
+			]
+		},
+		{
+			"part": "body",
+			"id": "body",
+			"invertAxis": "xy",
+			"translate": [0, -18, 0],
+			"texture": "textures/entity/creeper/creeper_armor.png",
+			"textureSize": [64, 32],
+			"submodels": [
+				{
+					"id": "body1",
+					"invertAxis": "xy",
+					"translate": [0, 7, 0],
+					"rotate": [32.5, 0, 0],
+					"boxes": [
+						{
+							"coordinates": [-4.5, -2.5, -2.5, 9, 7, 5],
+							"uvNorth": [44, 4, 52, 10],
+							"uvEast": [40, 4, 44, 10],
+							"uvSouth": [52, 4, 60, 10],
+							"uvWest": [60, 4, 64, 10],
+							"uvUp": [52, 4, 44, 0],
+							"uvDown": [60, 0, 52, 4]
+						}
+					]
+				},
+				{
+					"id": "body2",
+					"invertAxis": "xy",
+					"translate": [0, 6.5, 1],
+					"rotate": [10, 0, 0],
+					"boxes": [
+						{
+							"coordinates": [-4.4, 2.5, -2.25, 9, 7, 5],
+							"uvNorth": [28, 26, 36, 32],
+							"uvEast": [24, 26, 28, 32],
+							"uvSouth": [36, 26, 44, 32],
+							"uvWest": [44, 26, 48, 32],
+							"uvUp": [36, 26, 28, 22],
+							"uvDown": [44, 22, 36, 26]
+						}
+					]
+				},
+				{
+					"id": "body3",
+					"invertAxis": "xy",
+					"translate": [0, 10.75, 4.75],
+					"rotate": [-32.5, 0, 0],
+					"boxes": [
+						{
+							"coordinates": [-4.5, 2.5, -2.25, 9, 7, 5],
+							"uvNorth": [4, 26, 12, 32],
+							"uvEast": [0, 26, 4, 32],
+							"uvSouth": [12, 26, 20, 32],
+							"uvWest": [20, 26, 24, 32],
+							"uvUp": [12, 26, 4, 22],
+							"uvDown": [20, 22, 12, 26]
+						}
+					]
+				}
+			]
+		},
+		{
+			"part": "leg1",
+			"id": "leg1",
+			"invertAxis": "xy",
+			"translate": [-2, -6, -4],
+			"texture": "textures/entity/creeper/creeper_armor.png",
+			"textureSize": [64, 32],
+			"submodels": [
+				{
+					"id": "leg1.1",
+					"invertAxis": "xy",
+					"translate": [2.5, 6.5, -1.5],
+					"rotate": [25, -20, 10],
+					"boxes": [
+						{"coordinates": [-2, -5, -2, 4, 6, 4], "textureOffset": [36, 11]}
+					]
+				},
+				{
+					"id": "leg1.2",
+					"invertAxis": "xy",
+					"translate": [4.5, 0, 1.75],
+					"rotate": [0, -20, 0],
+					"boxes": [
+						{"coordinates": [-4.5, -0.5, -6.5, 4, 5, 4], "textureOffset": [48, 11]}
+					]
+				}
+			]
+		},
+		{
+			"part": "leg2",
+			"id": "leg2",
+			"invertAxis": "xy",
+			"translate": [2, -6, -4],
+			"texture": "textures/entity/creeper/creeper_armor.png",
+			"textureSize": [64, 32],
+			"submodels": [
+				{
+					"id": "leg2.1",
+					"invertAxis": "xy",
+					"translate": [-2.5, 6.5, -1.5],
+					"rotate": [25, 20, -10],
+					"boxes": [
+						{"coordinates": [-2, -5, -2, 4, 6, 4], "textureOffset": [38, 11]}
+					]
+				},
+				{
+					"id": "leg2.2",
+					"invertAxis": "xy",
+					"translate": [-4.5, 0, 1.75],
+					"rotate": [0, 20, 0],
+					"boxes": [
+						{"coordinates": [0.5, -0.5, -6.5, 4, 5, 4], "textureOffset": [50, 11]}
+					]
+				}
+			]
+		},
+		{
+			"part": "leg3",
+			"id": "leg3",
+			"invertAxis": "xy",
+			"translate": [-2, -6, 4],
+			"texture": "textures/entity/creeper/creeper_armor.png",
+			"textureSize": [64, 32],
+			"submodels": [
+				{
+					"id": "leg3.1",
+					"invertAxis": "xy",
+					"translate": [2.5, 6.5, 1.5],
+					"rotate": [-25, 20, 10],
+					"boxes": [
+						{"coordinates": [-1, -5, -2, 4, 6, 4], "textureOffset": [38, 11]}
+					]
+				},
+				{
+					"id": "leg3.2",
+					"invertAxis": "xy",
+					"translate": [4.5, 0, -1.75],
+					"rotate": [0, 20, 0],
+					"boxes": [
+						{"coordinates": [-4.5, -0.5, 2.5, 4, 5, 4], "textureOffset": [50, 11]}
+					]
+				}
+			]
+		},
+		{
+			"part": "leg4",
+			"id": "leg4",
+			"invertAxis": "xy",
+			"translate": [2, -6, 4],
+			"texture": "textures/entity/creeper/creeper_armor.png",
+			"textureSize": [64, 32],
+			"submodels": [
+				{
+					"id": "leg4.1",
+					"invertAxis": "xy",
+					"translate": [-2.5, 6.5, 1.5],
+					"rotate": [-25, -20, -10],
+					"boxes": [
+						{"coordinates": [-2, -5, -2, 4, 6, 4], "textureOffset": [38, 11]}
+					]
+				},
+				{
+					"id": "leg4.2",
+					"invertAxis": "xy",
+					"translate": [-4.5, 0, -1.75],
+					"rotate": [0, -20, 0],
+					"boxes": [
+						{"coordinates": [0.5, -0.5, 2.5, 4, 5, 4], "textureOffset": [50, 11]}
+					]
+				}
+			]
+		}
+	]
+}
